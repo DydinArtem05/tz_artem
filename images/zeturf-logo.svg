@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Background -->
+  <rect width="200" height="60" fill="#1a4d8f" rx="8"/>
+
+  <!-- Letter Z -->
+  <path d="M 20 15 L 50 15 L 20 40 L 50 40" stroke="#ffd700" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Letter E -->
+  <path d="M 60 15 L 85 15 M 60 15 L 60 40 M 60 27.5 L 80 27.5 M 60 40 L 85 40" stroke="#ffd700" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Text TURF -->
+  <text x="95" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white">turf</text>
+
+  <!-- Decorative element (horse silhouette simplified) -->
+  <circle cx="175" cy="30" r="12" fill="#ffd700" opacity="0.3"/>
+  <path d="M 170 28 Q 175 25 180 28" stroke="#ffd700" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
